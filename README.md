@@ -33,6 +33,7 @@ Not part of the upstream theme.
 | Icon | Name |
 |---|---|
 | <img src="BeautySolar/apps/scalable/musbox.svg" width="48" alt="musbox"> | `musbox` |
+| <img src="BeautySolar/apps/scalable/distributor-logo-mabox.svg" width="48" alt="Mabox logo"> | `distributor-logo-mabox` |
 
 ## Attribution
 
