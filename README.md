@@ -26,6 +26,14 @@ cp -r BeautySolar ~/.local/share/icons/
 
 Then select **BeautySolar** in your desktop environment's appearance settings.
 
+## Added icons
+
+Not part of the upstream theme.
+
+| Icon | Name |
+|---|---|
+| <img src="BeautySolar/apps/scalable/musbox.svg" width="48" alt="musbox"> | `musbox` |
+
 ## Attribution
 
 BeautySolar was created by Sajjad Abdollahzadeh and is based on BeautyLine.
