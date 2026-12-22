@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 22 22">
+  <defs>
+  <linearGradient id="g" x1="11" y1="22" x2="11" y2="0" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#ff2d00"/>
+    <stop offset="1" stop-color="#ffb340"/></linearGradient>
+  <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+  <rect x="3" y="3" width="16" height="7.6" rx="1.2" fill="white"/>
+  <rect x="7" y="5.8" width="1.6" height="5" fill="black"/>
+  <rect x="13.4" y="5.8" width="1.6" height="5" fill="black"/>
+  <rect x="10.2" y="2.9" width="1.6" height="3.2" fill="black"/>
+  <rect x="3" y="12" width="7.5" height="7" rx="1.2" fill="white"/>
+  <rect x="5.95" y="11.9" width="1.6" height="5" fill="black"/>
+  <rect x="11.5" y="12" width="7.5" height="7" rx="1.2" fill="white"/>
+  <rect x="14.2" y="13.8" width="4.9" height="1.2" fill="black"/>
+  <rect x="11.4" y="16" width="4.9" height="1.2" fill="black"/>
+  </mask>
+  </defs>
+  <path opacity="0.4" d="M0 11C0 5.81 0 3.22 1.61 1.61C3.22 0 5.81 0 11 0C16.19 0 18.78 0 20.39 1.61C22 3.22 22 5.81 22 11C22 16.19 22 18.78 20.39 20.39C18.78 22 16.19 22 11 22C5.81 22 3.22 22 1.61 20.39C0 18.78 0 16.19 0 11Z" fill="url(#g)"/>
+  <rect width="22" height="22" fill="url(#g)" mask="url(#m)"/>
+  </svg>
