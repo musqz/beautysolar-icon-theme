@@ -34,6 +34,12 @@ Not part of the upstream theme.
 |---|---|
 | <img src="BeautySolar/apps/scalable/musbox.svg" width="48" alt="musbox"> | `musbox` |
 | <img src="BeautySolar/apps/scalable/distributor-logo-mabox.svg" width="48" alt="Mabox logo"> | `distributor-logo-mabox` |
+| <img src="BeautySolar/apps/scalable/quickbox.svg" width="48" alt="Quickbox"> | `quickbox` |
+| <img src="BeautySolar/apps/scalable/archcanary.svg" width="48" alt="archcanary"> | `archcanary` |
+| <img src="BeautySolar/apps/scalable/archcanary-warning.svg" width="48" alt="archcanary warning"> | `archcanary-warning` |
+| <img src="BeautySolar/apps/scalable/archcanary-critical.svg" width="48" alt="archcanary critical"> | `archcanary-critical` |
+
+The `archcanary` shapes are from [yet-another-monochrome-icon-set](https://bitbucket.org/dirn-typo/yet-another-monochrome-icon-set) by dirn (GPL-3.0).
 
 ## Attribution
 
