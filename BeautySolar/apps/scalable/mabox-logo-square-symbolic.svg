@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
   <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#bebebe; }</style>
+  <linearGradient id="g" x1="8" y1="16" x2="8" y2="0" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#02aa93"/>
+    <stop offset="1" stop-color="#67ff80"/></linearGradient>
   </defs>
-  <path class="ColorScheme-Text" fill="currentColor" d="M0 0H16V16H0ZM1 1V15H15V1ZM3 3H13V13H10V6H9V13H7V6H6V13H3Z"/>
+  <path opacity="0.4" d="M0 8C0 4.23 0 2.34 1.17 1.17C2.34 0 4.23 0 8 0C11.77 0 13.66 0 14.83 1.17C16 2.34 16 4.23 16 8C16 11.77 16 13.66 14.83 14.83C13.66 16 11.77 16 8 16C4.23 16 2.34 16 1.17 14.83C0 13.66 0 11.77 0 8Z" fill="url(#g)"/>
+  <path fill-rule="evenodd" d="M0 8C0 4.23 0 2.34 1.17 1.17C2.34 0 4.23 0 8 0C11.77 0 13.66 0 14.83 1.17C16 2.34 16 4.23 16 8C16 11.77 16 13.66 14.83 14.83C13.66 16 11.77 16 8 16C4.23 16 2.34 16 1.17 14.83C0 13.66 0 11.77 0 8ZM1 8C1 4.7 1 3.05 2.02 2.02C3.05 1 4.7 1 8 1C11.3 1 12.95 1 13.98 2.02C15 3.05 15 4.7 15 8C15 11.3 15 12.95 13.98 13.98C12.95 15 11.3 15 8 15C4.7 15 3.05 15 2.02 13.98C1 12.95 1 11.3 1 8ZM3 3H13V13H10V6H9V13H7V6H6V13H3Z" fill="url(#g)"/>
 </svg>
