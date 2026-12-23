@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#bebebe; }</style>
+  </defs>
+  <path class="ColorScheme-Text" fill="currentColor" d="M1 1H15V15H11V5H10V15H6V5H5V15H1Z"/>
+</svg>
