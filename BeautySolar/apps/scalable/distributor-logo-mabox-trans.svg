@@ -4,5 +4,5 @@
     <stop stop-color="#018a77"/>
     <stop offset="1" stop-color="#67ff80"/></linearGradient>
   </defs>
-  <path transform="translate(-1.375 -1.375) scale(1.125)" d="M3 3H19V19H14.43V7.57H13.28V19H8.72V7.57H7.57V19H3Z" fill="url(#gm)"/>
+  <path transform="translate(-1.375 -1.375) scale(1.125)" d="M3 3H19V19H14.73V7.57H13.13V19H8.87V7.57H7.27V19H3Z" fill="url(#gm)"/>
 </svg>

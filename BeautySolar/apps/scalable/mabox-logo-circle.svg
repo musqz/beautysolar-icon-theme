@@ -9,5 +9,5 @@
   </defs>
   <circle opacity="0.4" cx="11" cy="11" r="11" fill="url(#g)"/>
   <path fill-rule="evenodd" d="M0 11A11 11 0 1 0 22 11A11 11 0 1 0 0 11ZM2 11A9 9 0 1 0 20 11A9 9 0 1 0 2 11Z" fill="url(#g)"/>
-  <path transform="translate(4.125 4.125) scale(0.625)" d="M3 3H19V19H14.43V7.57H13.28V19H8.72V7.57H7.57V19H3Z" fill="url(#gm)"/>
+  <path transform="translate(3.4375 3.4375) scale(0.6875)" d="M3 3H19V19H14.73V7.57H13.13V19H8.87V7.57H7.27V19H3Z" fill="url(#gm)"/>
 </svg>
