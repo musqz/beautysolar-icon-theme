@@ -1,0 +1,18 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M3 8H29C30.100 8 31 8.9 31 10V14C29.600 14 29 14.900 29 16S29.600 18 31 18V21H1V18C2.400 18 3 17.100 3 16S2.400 14 1 14V10C1 8.900 1.900 8 3 8Z" fill="url(#media_memory_a)"/>
+<rect x="5" y="11" width="6" height="7.500" rx="1" fill="url(#media_memory_a)"/>
+<rect x="13" y="11" width="6" height="7.500" rx="1" fill="url(#media_memory_a)"/>
+<rect x="21" y="11" width="6" height="7.500" rx="1" fill="url(#media_memory_a)"/>
+<rect x="3" y="22" width="2.400" height="4" rx="0.8" fill="url(#media_memory_a)"/>
+<rect x="7.2" y="22" width="2.400" height="4" rx="0.8" fill="url(#media_memory_a)"/>
+<rect x="11.4" y="22" width="2.400" height="4" rx="0.8" fill="url(#media_memory_a)"/>
+<rect x="18.2" y="22" width="2.400" height="4" rx="0.8" fill="url(#media_memory_a)"/>
+<rect x="22.4" y="22" width="2.400" height="4" rx="0.8" fill="url(#media_memory_a)"/>
+<rect x="26.6" y="22" width="2.400" height="4" rx="0.8" fill="url(#media_memory_a)"/>
+<defs>
+<linearGradient id="media_memory_a" x1="32" y1="32" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00E0D0"/>
+<stop offset="1" stop-color="#1E78FF"/>
+</linearGradient>
+</defs>
+</svg>

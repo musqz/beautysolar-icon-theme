@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M13.94 4C8.45 4 4 8.45 4 13.94V50.06C4 55.55 8.45 60 13.94 60H50.06C55.55 60 60 55.55 60 50.06V13.94C60 8.45 55.55 4 50.06 4Z" fill="url(#tabdock_a)"/>
+<path opacity="0.6" d="M9 34V22C9 19.800 10.800 18 13 18H19C21.200 18 23 19.800 23 22V34Z" fill="url(#tabdock_a)"/>
+<path opacity="0.6" d="M41 34V22C41 19.800 42.800 18 45 18H51C53.200 18 55 19.800 55 22V34Z" fill="url(#tabdock_a)"/>
+<path d="M24 40V17C24 14.800 25.800 13 28 13H36C38.200 13 40 14.800 40 17V40Z" fill="url(#tabdock_a)"/>
+<rect x="8" y="42" width="48" height="10" rx="5" fill="url(#tabdock_a)"/>
+<defs>
+<linearGradient id="tabdock_a" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#189CFC"/>
+<stop offset="1" stop-color="#1E78FF"/>
+</linearGradient>
+</defs>
+</svg>

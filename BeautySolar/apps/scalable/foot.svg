@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M13.94 4C8.45 4 4 8.45 4 13.94V50.06C4 55.55 8.45 60 13.94 60H50.06C55.55 60 60 55.55 60 50.06V13.94C60 8.45 55.55 4 50.06 4Z" fill="url(#foot_a)"/>
+<g transform="translate(22 37) rotate(12)">
+<path d="M0 -13C5 -13 7.5 -8.5 7 -3C6.7 0 5.5 2 5 4H-5C-5.3 2 -7 -1 -7 -5C-7 -10 -4 -13 0 -13Z" fill="url(#foot_a)"/>
+<path d="M-5 7H5V9.5C5 12 3 13.5 0 13.5S-5 12 -5 9.5Z" fill="url(#foot_a)"/>
+</g>
+<g transform="translate(43 26) rotate(28)">
+<path d="M0 -13C5 -13 7.5 -8.5 7 -3C6.7 0 5.5 2 5 4H-5C-5.3 2 -7 -1 -7 -5C-7 -10 -4 -13 0 -13Z" fill="url(#foot_a)"/>
+<path d="M-5 7H5V9.5C5 12 3 13.5 0 13.5S-5 12 -5 9.5Z" fill="url(#foot_a)"/>
+</g>
+<path d="M36 51H50" stroke="url(#foot_a)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<linearGradient id="foot_a" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4DFF88"/>
+<stop offset="1" stop-color="#00A8A0"/>
+</linearGradient>
+</defs>
+</svg>

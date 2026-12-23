@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M13.94 4C8.45 4 4 8.45 4 13.94V50.06C4 55.55 8.45 60 13.94 60H50.06C55.55 60 60 55.55 60 50.06V13.94C60 8.45 55.55 4 50.06 4Z" fill="url(#org_manjaro_pamac_manager_b)"/>
+<path d="M18 13H35C44.400 13 51 19.800 51 28.500S44.400 44 35 44H29V37.500H34.500C39.500 37.500 42.500 33.800 42.500 29S39.500 22 34.500 22H29Z" fill="url(#org_manjaro_pamac_manager_a)"/>
+<path d="M18 13L29 22V51H18Z" fill="url(#org_manjaro_pamac_manager_a)"/>
+<path opacity="0.3" d="M18 13L29 22H18Z" fill="#000"/>
+<path opacity="0.3" d="M29 37.500H32L29 47Z" fill="#000"/>
+<defs>
+<linearGradient id="org_manjaro_pamac_manager_a" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4DFF88"/>
+<stop offset="1" stop-color="#00A8A0"/>
+</linearGradient>
+<linearGradient id="org_manjaro_pamac_manager_b" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE030"/>
+<stop offset="1" stop-color="#FF8000"/>
+</linearGradient>
+</defs>
+</svg>
