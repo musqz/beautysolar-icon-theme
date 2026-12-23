@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M13.94 4C8.45 4 4 8.45 4 13.94V50.06C4 55.55 8.45 60 13.94 60H50.06C55.55 60 60 55.55 60 50.06V13.94C60 8.45 55.55 4 50.06 4Z" fill="url(#pacman_a)"/>
+<path d="M15 14H39C41.500 14 43 15 43 17V21L28 32L43 43V47C43 49 41.500 50 39 50H15C12 50 10 48 10 45V19C10 16 12 14 15 14Z" fill="url(#pacman_a)"/>
+<rect x="23" y="18" width="6" height="6" rx="1.500" fill="#3a1a00"/>
+<rect x="39" y="29" width="6" height="6" rx="1.500" fill="url(#pacman_a)"/>
+<rect x="49" y="29" width="6" height="6" rx="1.500" fill="url(#pacman_a)"/>
+<defs>
+<linearGradient id="pacman_a" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE030"/>
+<stop offset="1" stop-color="#FF8000"/>
+</linearGradient>
+</defs>
+</svg>

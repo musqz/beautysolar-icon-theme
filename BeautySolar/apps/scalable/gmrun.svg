@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M13.94 4C8.45 4 4 8.45 4 13.94V50.06C4 55.55 8.45 60 13.94 60H50.06C55.55 60 60 55.55 60 50.06V13.94C60 8.45 55.55 4 50.06 4Z" fill="url(#gmrun_a)"/>
+<rect x="9" y="17" width="46" height="30" rx="5" fill="url(#gmrun_a)" opacity="0.4"/>
+<path d="M9 22C9 19 11 17 14 17H50C53 17 55 19 55 22V25H9Z" fill="url(#gmrun_a)"/>
+<path d="M16 31L22 36L16 41M27 41H36" stroke="url(#gmrun_a)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45 28L51 28L46.500 34.500H52L41 46L43.500 37.500H39Z" fill="url(#gmrun_a)"/>
+<defs>
+<linearGradient id="gmrun_a" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5C8A"/>
+<stop offset="1" stop-color="#DE00C0"/>
+</linearGradient>
+</defs>
+</svg>

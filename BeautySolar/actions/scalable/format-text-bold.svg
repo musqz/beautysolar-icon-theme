@@ -1,0 +1,10 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect opacity="0.4" x="2" y="2" width="28" height="28" rx="7" fill="url(#format_text_bold_a)"/>
+<path d="M9 6.5H17.500C21.300 6.5 23.500 8.5 23.500 11.400C23.500 13.200 22.600 14.600 21.100 15.400C23.200 16.100 24.500 17.800 24.500 20C24.500 23.300 22 25.500 18 25.500H9ZM14 10.500V14H16.500C17.800 14 18.600 13.300 18.600 12.250S17.800 10.500 16.500 10.500ZM14 17.700V21.500H17C18.500 21.500 19.400 20.800 19.400 19.600S18.500 17.700 17 17.700Z" fill="url(#format_text_bold_a)" fill-rule="evenodd"/>
+<defs>
+<linearGradient id="format_text_bold_a" x1="32" y1="32" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DE00C0"/>
+<stop offset="1" stop-color="#8720FF"/>
+</linearGradient>
+</defs>
+</svg>

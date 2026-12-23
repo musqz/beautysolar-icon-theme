@@ -1,0 +1,11 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M13.94 4C8.45 4 4 8.45 4 13.94V50.06C4 55.55 8.45 60 13.94 60H50.06C55.55 60 60 55.55 60 50.06V13.94C60 8.45 55.55 4 50.06 4Z" fill="url(#fittsmon_wl_gui_a)"/>
+<path d="M11 11H22A11 11 0 0 1 11 22ZM53 11V22A11 11 0 0 1 42 11ZM11 53V42A11 11 0 0 1 22 53ZM53 53H42A11 11 0 0 1 53 42Z" fill="url(#fittsmon_wl_gui_a)"/>
+<path d="M24 22L46 31.500L36.500 34.500L43.500 43L39 46.700L32 38L27 45.500Z" fill="url(#fittsmon_wl_gui_a)" stroke="url(#fittsmon_wl_gui_a)" stroke-width="2" stroke-linejoin="round"/>
+<defs>
+<linearGradient id="fittsmon_wl_gui_a" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#189CFC"/>
+<stop offset="1" stop-color="#1E78FF"/>
+</linearGradient>
+</defs>
+</svg>

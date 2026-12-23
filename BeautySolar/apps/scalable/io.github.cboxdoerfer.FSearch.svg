@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M13.94 4C8.45 4 4 8.45 4 13.94V50.06C4 55.55 8.45 60 13.94 60H50.06C55.55 60 60 55.55 60 50.06V13.94C60 8.45 55.55 4 50.06 4Z" fill="url(#io_github_cboxdoerfer_FSearch_a)"/>
+<circle cx="28" cy="28" r="16" stroke="url(#io_github_cboxdoerfer_FSearch_a)" stroke-width="6"/>
+<path d="M41 41L52 52" stroke="url(#io_github_cboxdoerfer_FSearch_a)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 17L20.500 30H27L24.500 39.500L36 25.500H29.500Z" fill="url(#io_github_cboxdoerfer_FSearch_a)"/>
+<defs>
+<linearGradient id="io_github_cboxdoerfer_FSearch_a" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFB340"/>
+<stop offset="1" stop-color="#FF2D00"/>
+</linearGradient>
+</defs>
+</svg>
