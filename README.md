@@ -35,7 +35,6 @@ Not part of the upstream theme.
 | <img src="BeautySolar/apps/scalable/musbox.svg" width="48" alt="musbox"> | `musbox` |
 | <img src="BeautySolar/apps/scalable/distributor-logo-mabox.svg" width="48" alt="Mabox logo"> | `distributor-logo-mabox` |
 | <img src="BeautySolar/apps/scalable/distributor-logo-mabox-trans.svg" width="48" alt="Mabox M"> | `distributor-logo-mabox-trans` |
-| <img src="BeautySolar/apps/scalable/distributor-logo-mabox-neon.svg" width="48" alt="Mabox neon"> | `distributor-logo-mabox-neon` |
 | <img src="BeautySolar/apps/scalable/mabox-logo-circle.svg" width="48" alt="Mabox circle"> | `mabox-logo-circle` |
 | <img src="BeautySolar/apps/scalable/mabox-logo-square.svg" width="48" alt="Mabox square"> | `mabox-logo-square` |
 | <img src="BeautySolar/apps/scalable/distributor-logo-mabox-symbolic.svg" width="48" alt="Mabox symbolic"> | `distributor-logo-mabox-symbolic` |
