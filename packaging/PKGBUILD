@@ -10,7 +10,7 @@ url='https://github.com/musqz/beautysolar-icon-theme'
 license=('GPL-3.0-only')
 depends=('hicolor-icon-theme')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/musqz/$pkgname/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('fc4762237ea642c8e15a774ebc27ce4706f8272dbe12ecc3830374a69b3b13b0')
 
 package() {
   install -dm755 "$pkgdir/usr/share/icons"
