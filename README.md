@@ -34,6 +34,13 @@ Not part of the upstream theme.
 |---|---|
 | <img src="BeautySolar/apps/scalable/musbox.svg" width="48" alt="musbox"> | `musbox` |
 | <img src="BeautySolar/apps/scalable/distributor-logo-mabox.svg" width="48" alt="Mabox logo"> | `distributor-logo-mabox` |
+| <img src="BeautySolar/apps/scalable/distributor-logo-mabox-trans.svg" width="48" alt="Mabox M"> | `distributor-logo-mabox-trans` |
+| <img src="BeautySolar/apps/scalable/distributor-logo-mabox-neon.svg" width="48" alt="Mabox neon"> | `distributor-logo-mabox-neon` |
+| <img src="BeautySolar/apps/scalable/mabox-logo-circle.svg" width="48" alt="Mabox circle"> | `mabox-logo-circle` |
+| <img src="BeautySolar/apps/scalable/mabox-logo-square.svg" width="48" alt="Mabox square"> | `mabox-logo-square` |
+| <img src="BeautySolar/apps/scalable/distributor-logo-mabox-symbolic.svg" width="48" alt="Mabox symbolic"> | `distributor-logo-mabox-symbolic` |
+| <img src="BeautySolar/apps/scalable/mabox-logo-circle-symbolic.svg" width="48" alt="Mabox circle symbolic"> | `mabox-logo-circle-symbolic` |
+| <img src="BeautySolar/apps/scalable/mabox-logo-square-symbolic.svg" width="48" alt="Mabox square symbolic"> | `mabox-logo-square-symbolic` |
 | <img src="BeautySolar/apps/scalable/quickbox.svg" width="48" alt="Quickbox"> | `quickbox` |
 | <img src="BeautySolar/apps/scalable/archcanary.svg" width="48" alt="archcanary"> | `archcanary` |
 | <img src="BeautySolar/apps/scalable/archcanary-warning.svg" width="48" alt="archcanary warning"> | `archcanary-warning` |
