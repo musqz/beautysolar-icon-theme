@@ -8,6 +8,6 @@ pkgbase = beautysolar-icon-theme
 	license = MIT
 	depends = hicolor-icon-theme
 	source = beautysolar-icon-theme-20261225.1.tar.gz::https://github.com/musqz/beautysolar-icon-theme/archive/refs/tags/v20261225.1.tar.gz
-	sha256sums = SKIP
+	sha256sums = a3dbb6b46c122fbcbfc7dec01e5a4c86f4521e2bd55615f766e25b4f6de08df6
 
 pkgname = beautysolar-icon-theme
