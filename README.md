@@ -55,6 +55,7 @@ Not part of the upstream theme.
 | <img src="BeautySolar/apps/scalable/espanso.svg" width="48" alt="espanso"> | `espanso` |
 | <img src="BeautySolar/apps/scalable/tabdock.svg" width="48" alt="tabdock"> | `tabdock` |
 | <img src="BeautySolar/apps/scalable/com.borgbase.Vorta.svg" width="48" alt="com.borgbase.Vorta"> | `com.borgbase.Vorta` |
+| <img src="BeautySolar/apps/scalable/vorta-tray.svg" width="48" alt="vorta-tray"> | `vorta-tray` |
 | <img src="BeautySolar/apps/scalable/gxkb.svg" width="48" alt="gxkb"> | `gxkb` |
 | <img src="BeautySolar/apps/scalable/io.github.cboxdoerfer.FSearch.svg" width="48" alt="io.github.cboxdoerfer.FSearch"> | `io.github.cboxdoerfer.FSearch` |
 | <img src="BeautySolar/actions/scalable/go-bottom.svg" width="48" alt="go-bottom"> | `go-bottom` |
@@ -68,7 +69,7 @@ Not part of the upstream theme.
 
 The `archcanary` shapes are from [yet-another-monochrome-icon-set](https://bitbucket.org/dirn-typo/yet-another-monochrome-icon-set) by dirn (GPL-3.0).
 
-The `org.manjaro.pamac.manager` shape follows the [pamac](https://github.com/manjaro/pamac) logo (GPL-3.0), `com.borgbase.Vorta` the [Vorta](https://github.com/borgbase/vorta) logo (GPL-3.0).
+The `org.manjaro.pamac.manager` shape follows the [pamac](https://github.com/manjaro/pamac) logo (GPL-3.0), `com.borgbase.Vorta` and `vorta-tray` the [Vorta](https://github.com/borgbase/vorta) logo (GPL-3.0).
 
 `noctalia` is from the [Noctalia](https://github.com/noctalia-dev/noctalia) logo (MIT, [BeautySolar/COPYING.noctalia](BeautySolar/COPYING.noctalia)), `dev.noctalia.luciole` from the [Luciole](https://github.com/noctalia-dev/luciole) logo (MIT, [BeautySolar/COPYING.luciole](BeautySolar/COPYING.luciole)).
 
