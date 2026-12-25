@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="8 8 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.6" d="M19.500 15C20.200 13.800 21.400 13 22.800 13H41.200C42.600 13 43.800 13.800 44.500 15L53 30H11Z" fill="url(#vorta_tray_a)"/>
+<path d="M16 33H48C51.900 33 55 36.100 55 40V44C55 47.900 51.900 51 48 51H16C12.100 51 9 47.900 9 44V40C9 36.100 12.100 33 16 33Z" fill="url(#vorta_tray_a)"/>
+<circle cx="36" cy="42" r="4" fill="url(#vorta_tray_b)"/>
+<circle cx="47" cy="42" r="4" fill="url(#vorta_tray_d)"/>
+<defs>
+<linearGradient id="vorta_tray_a" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#189CFC"/>
+<stop offset="1" stop-color="#1E78FF"/>
+</linearGradient>
+<linearGradient id="vorta_tray_b" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5A4D"/>
+<stop offset="1" stop-color="#E0001B"/>
+</linearGradient>
+<linearGradient id="vorta_tray_d" x1="64" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFB340"/>
+<stop offset="1" stop-color="#FF8A00"/>
+</linearGradient>
+</defs>
+</svg>
